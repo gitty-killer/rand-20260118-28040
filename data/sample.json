@@ -1,0 +1,115 @@
+{
+  "items": [
+    {
+      "id": "meal-01",
+      "name": "meal_01",
+      "category": "protein",
+      "amount": 13,
+      "score": 53,
+      "status": "ok"
+    },
+    {
+      "id": "meal-02",
+      "name": "meal_02",
+      "category": "veg",
+      "amount": 16,
+      "score": 56,
+      "status": "ok"
+    },
+    {
+      "id": "meal-03",
+      "name": "meal_03",
+      "category": "grain",
+      "amount": 19,
+      "score": 59,
+      "status": "ok"
+    },
+    {
+      "id": "meal-04",
+      "name": "meal_04",
+      "category": "snack",
+      "amount": 22,
+      "score": 62,
+      "status": "needs_review"
+    },
+    {
+      "id": "meal-05",
+      "name": "meal_05",
+      "category": "unknown",
+      "amount": 25,
+      "score": 65,
+      "status": "ok"
+    },
+    {
+      "id": "meal-06",
+      "name": "meal_06",
+      "category": "veg",
+      "amount": 28,
+      "score": 68,
+      "status": "ok"
+    },
+    {
+      "id": "meal-07",
+      "name": "meal_07",
+      "category": "grain",
+      "amount": 31,
+      "score": 71,
+      "status": "ok"
+    },
+    {
+      "id": "meal-08",
+      "name": "meal_08",
+      "category": "snack",
+      "amount": 34,
+      "score": 74,
+      "status": "needs_review"
+    },
+    {
+      "id": "meal-09",
+      "name": "meal_09",
+      "category": "protein",
+      "amount": 37,
+      "score": 77,
+      "status": "ok"
+    },
+    {
+      "id": "meal-10",
+      "name": "meal_10",
+      "category": "veg",
+      "amount": 40,
+      "score": 80,
+      "status": "ok"
+    },
+    {
+      "id": "meal-11",
+      "name": "meal_11",
+      "category": "grain",
+      "amount": 43,
+      "score": 83,
+      "status": "ok"
+    },
+    {
+      "id": "meal-12",
+      "name": "meal_12",
+      "category": "snack",
+      "amount": 46,
+      "score": 86,
+      "status": "needs_review"
+    }
+  ],
+  "rules": {
+    "min_amount": 5,
+    "max_amount": 60,
+    "allowed_statuses": [
+      "ok",
+      "needs_review",
+      "blocked"
+    ]
+  },
+  "expected": {
+    "total_amount": 354,
+    "avg_score": 69.5,
+    "top_item": "meal-12",
+    "issue_count": 1
+  }
+}

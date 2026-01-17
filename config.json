@@ -1,0 +1,13 @@
+{
+  "project_title": "Meal Plan Builder",
+  "goal": "Allocate meals across nutrition categories and avoid gaps.",
+  "entity_name": "meal",
+  "amount_label": "calories",
+  "score_label": "nutrition_score",
+  "categories": [
+    "protein",
+    "veg",
+    "grain",
+    "snack"
+  ]
+}
